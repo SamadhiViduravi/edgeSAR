@@ -1,29 +1,37 @@
-# Manuscript draft v2.21: where each result comes from
+# Manuscript draft v2.22: where each result comes from
 
-This file maps every table, figure and result section of manuscript draft v2.21 (*Adapting a Hidden-State Task Classifier to a 4-Bit
+This file maps every table, figure and result section of manuscript draft v2.22 (*Adapting a Hidden-State Task Classifier to a 4-Bit
 Language Model: Missed Incidents and a Label-Free Check in Simulated Multi-UAV Rescue*) to the files of this repository (git tag
-`paper-v2.21`). Some older READMEs and result files inside the folders use the table numbers of earlier drafts; this manifest gives the
-current numbers. No earlier result file was changed for v2.18 to v2.21; the exploratory analyses of Section V-M are in
-`checklist_2026-11-28/` (v2.19 added `checklist_k14.py` and `checklist_k14_post.py` with their outputs).
+`paper-v2.22`). Some older READMEs and result files inside the folders use the table numbers of earlier drafts; this manifest gives the
+current numbers. No earlier result file was changed for v2.18 to v2.22; the exploratory analyses of Section V-M are in
+`checklist_2026-11-28/` (v2.19 added `checklist_k14.py` and `checklist_k14_post.py` with their outputs) and, for v2.22, in `exploratory_v2.22/`.
+
+**Draft v2.22 (20 pages) keeps the numbering of v2.20 and v2.21 and adds exploratory results** asked for by the AI checks of v2.21, all in
+`exploratory_v2.22/`: Section V-M.8 with the last two columns of Table 7 and Table S7 (two-option shortlists of the check and of a fixed
+pair, a field-weighted disagreement score as a rival of the check, the two failures of the check paired by episode) and the CPU replay of
+Section V-M.6 (Table S8); the online appendix gains Section S-D and Tables S7 and S8 (`paper_v2.22_online_appendix/`); Tables S1 to S6
+are unchanged. Wording fixes: first use of LLM and GPTQ, the logits of (2), the normalization of the map, what the check can establish,
+the 55.9 / 64.1 accuracies, the load of the text-baseline sentence of the abstract.
 
 **Draft v2.21 (19 pages) has the numbering of the short draft v2.20 and changes only wording**: it describes the parser rule of Section III
 (see the row below), limits "no fresh report is used for any fitting" to the pre-specified analyses, qualifies three conclusions and sets
 Table 6 one column wide; no number changed. Its Appendix keeps two tables (A1, A2). The prompt template, Tables S1 to S6 and the
-definitions of the analyses of Section V-M are in `ONLINE_APPENDIX_v2.21.pdf` (made from the v2.19 source by
-`paper_v2.21_online_appendix/make_online_appendix_v221.py`, so every number is the one that v2.19 printed; the same content as
-`ONLINE_APPENDIX_v2.20.pdf` in the tag `paper-v2.20`). Numbers in v2.20 and v2.21 compared with v2.19:
+definitions of the analyses of Section V-M are in `ONLINE_APPENDIX_v2.22.pdf` (made from the v2.19 source by
+`paper_v2.22_online_appendix/make_online_appendix_v222.py`, so every number of S1 to S6 is the one that v2.19 printed; the same
+content as `ONLINE_APPENDIX_v2.20.pdf` and `ONLINE_APPENDIX_v2.21.pdf` in the tags `paper-v2.20` and `paper-v2.21`, plus Section S-D and
+Tables S7 and S8). Numbers in v2.20 to v2.22 compared with v2.19:
 Appendix A (prompt) -> online appendix S-A; Table B1 -> S1; B4 -> S2; B2 -> S3; B3 -> S4; C1 -> S5; C3 -> S6; C2 -> A1; C4 -> A2.
 Sections: V-J.1 and V-J.2 -> V-J.1; V-J.3 -> V-J.2; V-J.4 to V-J.6 -> V-J.3; V-J.7 -> V-J.4; V-J.8 -> V-J.5; V-M.2 and V-M.7 -> V-M.2;
 V-M.3 and V-M.10 -> V-M.3; V-M.4 and V-M.5 -> V-M.4; V-M.6 -> V-M.5; V-M.8 -> V-M.6; V-M.9 -> V-M.7. Tables 1 to 8 and Figs. 1 to 4 keep
 their numbers. Zenodo version 1.2 (23 Nov 2026) holds the files up
 to that date; the analyses of Sections V-I, V-J.8, V-K and V-L (`deployment_check/`, `fresh_confirmation/review_r9.py`,
 `fresh_confirmation/review_r10*.py`, `check_confirmation/`) and the files added with the tags `paper-v2.16`, `paper-v2.17`,
-`paper-v2.18`, `paper-v2.20` and `paper-v2.21` are only in this repository.
+`paper-v2.18`, `paper-v2.20`, `paper-v2.21` and `paper-v2.22` are only in this repository.
 
 **Zenodo file name.** The Zenodo record of the code and confirmation package (doi:10.5281/zenodo.24454853, version 1.2) holds one archive,
 `EdgeSAR_code_and_confirmation_v1.3_for_Zenodo.zip`. "v1.3" in the file name is our internal package number; the record's version is 1.2.
 
-| Manuscript v2.21 | Files | Notes |
+| Manuscript v2.22 | Files | Notes |
 |---|---|---|
 | Section III (system), online appendix S-A (prompt) | `zenodo_v1/code/` (study code; prompt template in `zenodo_v1/code/edgesar_pilot/common.py`), `code/repair_package/` | Allocator, simulator, heads, recentering and the label-free map. |
 | Section III, record assembly (parser rule) | `zenodo_v1/code/edgesar_pilot/baselines.py` (`_assemble`, `find_target`), `zenodo_v1/code/edgesar_pilot/common.py` (`validate`) | The incident link is an identifier written in the report, else the first open incident whose landmark it names; a new incident gets the first landmark named. A predicted CREATE_VERIFICATION without a named landmark, or an UPDATE_INCIDENT or CLOSE_INCIDENT without a linked open incident, becomes NO_ACTION (same code for every hidden-state arm and TF-IDF; the rule engine uses the same parser). |
@@ -61,12 +69,15 @@ to that date; the analyses of Sections V-I, V-J.8, V-K and V-L (`deployment_chec
 | Section V-M.5, Table A2 (simulator variants) | `out/checklist_results.json` (`K13_simulator_variants`) | Same records replayed in every variant. |
 | Section V-M.7, Table A2 (Qwen2.5-1.5B rows) | `checklist_2026-11-28/qwen_replication.py`, `out/qwen_results_prefix.json`, `out/qwen_results_end.json`; vectors made with `qwen_kit/`, run records in `qwen_extraction/` | Exploratory. Same development reports, code, folds, seeds and label draws as the Llama study. |
 | Section V-M.6 (CPU-changed records) | `out/checklist_results.json` (`K11_cpu_margins`), from `deployment_check/folded/folded_q4.npz` and `deployment_check/out/A_cpu_mmap_ctx4096_400reports/` | |
+| Section V-M.6, Table S8 (CPU replay: unchanged FP16 classifier, map and 1,000-label retraining on the CPU and GPU vectors of the 400 reports of deployment run A) | `exploratory_v2.22/cpu_replay.py`, `out/cpu_replay.json`, `out/cpu_replay.md` | Exploratory (added in v2.22). Self-checks: the refitted folded map equals `deployment_check/folded/folded_q4.npz`; on the run's CPU vectors the map's records equal the 400 live records; replaying the map gives the run's 65 (GPU vectors) and 66 (CPU vectors) missed incidents. Needs the run's `live_vectors_q4_prefix.npy` (not redistributed). |
+| Section V-M.8, Table 7 (last two columns), Table S7: shortlists of two label-free options, the two failures of the check | `exploratory_v2.22/shortlist_failures.py`, `out/shortlist_failures.json`, `out/shortlist_failures.md` | Post hoc (added in v2.22), from the saved outputs of the single frozen run (`check_confirmation/results/check_results.json`, `check_episodes.json`); nothing refitted; asserts equality with the saved penalties. |
+| Section V-M.8, Table 7 (field-weighted column), Table S7: field-weighted disagreement score | `exploratory_v2.22/fw_records.py` (records of all candidates rebuilt by executing the frozen block of `check_confirmation/check_confirm.py`; asserts the saved flips, sensor flips and accuracy drops for all 468 set-C and 234 set-A/B rows), `fw_analysis.py` (weights fitted on sets A and B, frozen, applied to set C), `fw_upper_bound.py` (weights refitted on each set-C condition); `out/fw_records_C.json`, `out/fw_records_AB.json`, `out/fw_analysis.json`, `out/fw_analysis.md`, `out/fw_upper_bound.json` | Post hoc (added in v2.22). |
 | Section III, incident accounting | `out/checklist_results.json` (`K7_incident_accounting`) | 10,880 open incidents + 1,500 CREATE - 900 CLOSE = 11,480. |
 | Fig. 1 | (diagram; no data) | |
 | Table 8 | (comparison with published studies; no data) | |
 | Q3_K_M model file | `check_confirmation/DEVIATIONS.md` item 1, `zenodo_v1/code/edgesar_pilot/results/model_hashes.json` | SHA-256 of the laptop file checked on 26 Nov 2026: equal to the pilot record. |
 
-## Head fitting: which code, which folds (Section IV-A and IV-B of v2.21)
+## Head fitting: which code, which folds (Section IV-A and IV-B of v2.22)
 
 All heads are multinomial logistic regressions with an L2 penalty on standardized vectors, with C chosen from
 {0.0003, 0.003, 0.03, 0.3, 3} by three-fold grouped cross-validation on held-out cross-entropy. Two implementations were used:
@@ -81,7 +92,7 @@ All heads are multinomial logistic regressions with an L2 penalty on standardize
 The label-free map (`ppr_lib.AffineMap`) chooses its ridge strength with three folds grouped by masked template in every study. Its means
 and scales are computed once from all its fitting reports.
 
-**Earlier numbering.** Drafts v2.14 to v2.19 used Tables B1 to B4 and (from v2.18) C1 to C4; see the mapping above for v2.20 and v2.21. Draft v2.13 called Tables B1 to B4 "Supplementary Tables S1 to S4" (`supplementary/`, same numbers). Drafts up to
+**Earlier numbering.** Drafts v2.14 to v2.19 used Tables B1 to B4 and (from v2.18) C1 to C4; see the mapping above for v2.20 to v2.22. Draft v2.13 called Tables B1 to B4 "Supplementary Tables S1 to S4" (`supplementary/`, same numbers). Drafts up to
 v2.12 numbered the exploratory tables 6 to 11; `fresh_confirmation/REVIEW_RESULTS.md` keeps that numbering.
 
 **Note on `development_study/README_SUPPLEMENT.md`.** Its "Protocol file note" says that line 3 of `PROTOCOL_PRACTICAL_ADVANTAGE.md` was

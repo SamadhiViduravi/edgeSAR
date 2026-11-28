@@ -1,0 +1,118 @@
+{
+ "episodes": 20,
+ "incidents": 752,
+ "missed": {
+  "gold": 48,
+  "unchanged GPU": 112,
+  "map GPU": 65,
+  "retrained GPU": 65,
+  "unchanged CPU": 108,
+  "map CPU": 66,
+  "retrained CPU": 64,
+  "FP16": 61
+ },
+ "missed_share_pct": {
+  "gold": 6.382978723404255,
+  "unchanged GPU": 14.893617021276595,
+  "map GPU": 8.643617021276597,
+  "retrained GPU": 8.643617021276597,
+  "unchanged CPU": 14.361702127659576,
+  "map CPU": 8.77659574468085,
+  "retrained CPU": 8.51063829787234,
+  "FP16": 8.111702127659575
+ },
+ "paired": {
+  "unchanged minus map, CPU": {
+   "diff_pp": 5.585106382978723,
+   "ci95": [
+    3.75,
+    7.571851841920919
+   ],
+   "episodes_a_worse": 15,
+   "episodes_b_worse": 0
+  },
+  "unchanged minus map, GPU": {
+   "diff_pp": 6.25,
+   "ci95": [
+    4.161403894817912,
+    8.513411485018649
+   ],
+   "episodes_a_worse": 16,
+   "episodes_b_worse": 1
+  },
+  "unchanged minus FP16, CPU": {
+   "diff_pp": 6.25,
+   "ci95": [
+    4.40771349862259,
+    8.157962912462501
+   ],
+   "episodes_a_worse": 18,
+   "episodes_b_worse": 0
+  },
+  "map minus FP16, CPU": {
+   "diff_pp": 0.6648936170212766,
+   "ci95": [
+    -0.62348036159601,
+    2.130329986083718
+   ],
+   "episodes_a_worse": 6,
+   "episodes_b_worse": 5
+  },
+  "map minus retrained, CPU": {
+   "diff_pp": 0.26595744680851063,
+   "ci95": [
+    -0.2684563758389262,
+    0.9549795361527967
+   ],
+   "episodes_a_worse": 2,
+   "episodes_b_worse": 1
+  },
+  "map minus retrained, GPU": {
+   "diff_pp": 0.0,
+   "ci95": [
+    -0.687757909215956,
+    0.6451612903225806
+   ],
+   "episodes_a_worse": 3,
+   "episodes_b_worse": 3
+  },
+  "unchanged CPU minus unchanged GPU": {
+   "diff_pp": -0.5319148936170213,
+   "ci95": [
+    -1.2706480304955527,
+    0.13210476470053745
+   ],
+   "episodes_a_worse": 1,
+   "episodes_b_worse": 4
+  },
+  "map CPU minus map GPU": {
+   "diff_pp": 0.13297872340425532,
+   "ci95": [
+    -0.5188235888624994,
+    0.9138381201044387
+   ],
+   "episodes_a_worse": 2,
+   "episodes_b_worse": 2
+  }
+ },
+ "records_changed_gpu_to_cpu": {
+  "unchanged": 35,
+  "map": 42,
+  "retrained": 48
+ },
+ "record_accuracy_pct": {
+  "unchanged GPU": 60.0,
+  "map GPU": 71.25,
+  "retrained GPU": 72.75,
+  "unchanged CPU": 61.25,
+  "map CPU": 68.25,
+  "retrained CPU": 72.0,
+  "FP16": 71.75
+ },
+ "self_checks": {
+  "folded_map_max_abs_diff_vs_shipped": 0.0,
+  "cpu_map_records_equal_live_run": 400,
+  "map_gpu_missed_equals_saved_replay": 65,
+  "map_cpu_missed_equals_live": 66
+ }
+}

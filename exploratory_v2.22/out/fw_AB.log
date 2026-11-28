@@ -1,0 +1,4 @@
+target Q4_K_M: 37 candidates fitted in 47 s
+candidates rebuilt in 60 s; arms: 40
+self-check passed: flips, sensor flips and accuracy drop equal the frozen run for 234 of 234 candidate-condition rows
+exit 0
