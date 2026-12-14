@@ -1,3 +1,25 @@
+# Manuscript v2.26: where each result comes from
+
+Manuscript v2.26 (*Adapting a Hidden-State Task Classifier to a 4-Bit Language Model: Missed Incidents and a Label-Free Ranking Check in
+Simulated Multi-UAV Rescue*, git tag `paper-v2.26`) was revised after the co-authors' reviews. **No earlier result and no earlier result file changed**; v2.26 adds the exploratory human-written pilot (last rows below). Only
+the place of some material changed:
+
+| v2.22 to v2.25 | v2.26 |
+|---|---|
+| Section V-M.1 to V-M.8 (full text) | Supplementary material, Section S-C, items S-C.1 to S-C.8 (the manuscript keeps a one-paragraph summary as Section V-M) |
+| Section V-J.1, V-J.3 and V-J.5 (full text) | Supplementary material, Section S-B (the manuscript keeps short versions) |
+| Section V-L, post hoc correlations (six label-free options, 15 method means) and the set-C1 penalties of CORAL, Procrustes and recentering | Supplementary material, Section S-D (the manuscript keeps the dependence of the 39 candidates and the main penalties) |
+| Table 7, last two columns (field-weighted score, shortlist excess) | Table S7 (unchanged) |
+| Appendix Table A1 | Table S9 |
+| Appendix Table A2 | Table S10 |
+| `ONLINE_APPENDIX_v2.22.pdf` (Tables S1 to S8) | `SUPPLEMENTARY_MATERIAL_v2.26.pdf` (Tables S1 to S15), source in `paper_v2.26_supplement/` |
+| (new in v2.26) Section V-N, Table 9 | `human_pilot_v2.26/results_posthoc_v2.json` (post hoc matcher) and `human_pilot_v2.26/results_human_pilot.json` (frozen analysis) |
+| (new in v2.26) Supplementary Section S-E, Tables S11 to S15 | `human_pilot_v2.26/results_posthoc_v2.json` |
+
+The file map below is the one of draft v2.22; read its section and table numbers through the table above.
+
+---
+
 # Manuscript draft v2.22: where each result comes from
 
 This file maps every table, figure and result section of manuscript draft v2.22 (*Adapting a Hidden-State Task Classifier to a 4-Bit
