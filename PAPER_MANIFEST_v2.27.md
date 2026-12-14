@@ -1,20 +1,20 @@
-# Manuscript v2.26: where each result comes from
+# Manuscript v2.27: where each result comes from
 
-Manuscript v2.26 (*Adapting a Hidden-State Task Classifier to a 4-Bit Language Model: Missed Incidents and a Label-Free Ranking Check in
-Simulated Multi-UAV Rescue*, git tag `paper-v2.26`) was revised after the co-authors' reviews. **No earlier result and no earlier result file changed**; v2.26 adds the exploratory human-written pilot (last rows below). Only
+Manuscript v2.27 (*Adapting a Hidden-State Task Classifier to a 4-Bit Language Model: Missed Incidents and a Label-Free Ranking Check in
+Simulated Multi-UAV Rescue*, git tag `paper-v2.27`) was revised after the co-authors' reviews. **No result and no result file changed.** v2.27 is a single file with an appendix; it adds Algorithm 1 (a step-by-step statement of the label-free mission check of Section IV-F) and Table 9 (the report sets); neither adds a result. Only
 the place of some material changed:
 
-| v2.22 to v2.25 | v2.26 |
+| v2.22 to v2.25 | v2.27 (one file) |
 |---|---|
-| Section V-M.1 to V-M.8 (full text) | Supplementary material, Section S-C, items S-C.1 to S-C.8 (the manuscript keeps a one-paragraph summary as Section V-M) |
-| Section V-J.1, V-J.3 and V-J.5 (full text) | Supplementary material, Section S-B (the manuscript keeps short versions) |
-| Section V-L, post hoc correlations (six label-free options, 15 method means) and the set-C1 penalties of CORAL, Procrustes and recentering | Supplementary material, Section S-D (the manuscript keeps the dependence of the 39 candidates and the main penalties) |
-| Table 7, last two columns (field-weighted score, shortlist excess) | Table S7 (unchanged) |
-| Appendix Table A1 | Table S9 |
-| Appendix Table A2 | Table S10 |
-| `ONLINE_APPENDIX_v2.22.pdf` (Tables S1 to S8) | `SUPPLEMENTARY_MATERIAL_v2.26.pdf` (Tables S1 to S15), source in `paper_v2.26_supplement/` |
-| (new in v2.26) Section V-N, Table 9 | `human_pilot_v2.26/results_posthoc_v2.json` (post hoc matcher) and `human_pilot_v2.26/results_human_pilot.json` (frozen analysis) |
-| (new in v2.26) Supplementary Section S-E, Tables S11 to S15 | `human_pilot_v2.26/results_posthoc_v2.json` |
+| Section V-M.1 to V-M.8 (full text) | Section V-M, one summary paragraph; definitions in the Appendix |
+| Section V-J.1, V-J.3 and V-J.5 (full text) | short versions in Section V-J; the recalibration comparators are defined in the Appendix |
+| Online appendix Table S1 (template overlap) | overlap shares in Table 9; full counts in the result files listed for S1 below |
+| Online appendix Table S2 (unseen text and templates) | Appendix Table A1 |
+| Table 7, last two columns, and the shortlist analysis | Appendix Table A2 |
+| Appendix Table A2 of v2.25 (robustness, Qwen) | Appendix Table A3 |
+| Online appendix Tables S3 to S6, S8 and Table A1 of v2.25 | not in v2.27; their numbers are summarized in Sections V-J and V-M, and their result files are listed below |
+| (new) Table 9, report sets | counts from Sections IV-B, IV-C, IV-G and V-J.1 (no new result file) |
+| (new) Algorithm 1 | a step-by-step statement of Section IV-F (no result) |
 
 The file map below is the one of draft v2.22; read its section and table numbers through the table above.
 
